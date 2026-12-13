@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Support · Sheathed</title>
+<meta name="description" content="Support page for Sheathed (藏器), a local-first investment decision tool.">
+<style>
+  :root{--ink:#1b1b1f;--sub:#6b6b73;--line:#e8e3d8;--gold:#b8860b;--bg:#faf8f3;--card:#fff}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.75 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:760px;margin:0 auto;padding:40px 22px 72px}
+  .brand{display:flex;align-items:baseline;gap:10px;margin-bottom:6px}
+  .brand b{font-size:22px}
+  .brand span{color:var(--gold);font-size:13px;letter-spacing:.14em;text-transform:uppercase}
+  .tag{color:var(--sub);font-size:14px;margin:0 0 26px}
+  h2{font-size:18px;margin:34px 0 8px;padding-top:18px;border-top:1px solid var(--line)}
+  h2:first-of-type{border-top:0;padding-top:0}
+  h3{font-size:15px;margin:18px 0 4px;color:var(--ink)}
+  p,li{color:#2c2c31}
+  ul{padding-left:20px;margin:8px 0}
+  li{margin:5px 0}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:16px 0}
+  .card b{color:var(--gold)}
+  .meta{color:var(--sub);font-size:13px}
+  code{background:#f2eee4;border-radius:6px;padding:1px 6px;font-size:13px}
+  a{color:var(--gold);text-decoration:none;border-bottom:1px solid rgba(184,134,11,.35)}
+  footer{margin-top:40px;padding-top:18px;border-top:1px solid var(--line);color:var(--sub);font-size:13px}
+  .switch{display:flex;gap:10px;margin:0 0 24px}
+  .switch button{cursor:pointer;border:1px solid var(--line);background:#fff;color:var(--sub);border-radius:999px;padding:6px 14px;font-size:13px}
+  .switch button.on{border-color:var(--gold);color:var(--gold)}
+  [data-lang]{display:none}
+  [data-lang].on{display:block}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="brand"><b>藏器 · Sheathed</b><span>Support</span></div>
+  <p class="tag">One decision at a time. If something does not work, write to us.</p>
+
+  <div class="switch">
+    <button data-set="en" class="on">English</button>
+    <button data-set="zh">中文</button>
+  </div>
+
+  <section data-lang="en" class="on">
+    <h2>Contact</h2>
+    <div class="card"><b>Email:</b> <a href="mailto:support@sheathed.app">support@sheathed.app</a><br>
+    <span class="meta">We usually reply within 2 business days. Please include your iOS version and the app version (Pro panel → About).</span></div>
+
+    <h2>How to use it in one minute</h2>
+    <ul>
+      <li>Type one sentence about the decision — “Buy this flat at 6.8M, 30% down, 35% income?” — in the main box.</li>
+      <li>Add the numbers you know (price, valuation, cash flow, debt) under <b>Additional inputs</b>. Filling them in gives a more specific verdict.</li>
+      <li>Tap <b>Assess</b>. You get a verdict, three weighted reasons, the biggest risk, three next actions and the missing information.</li>
+      <li>Tap <b>Save as project</b> to bring it into the workbench, or <b>Add to watchlist</b> to keep observing.</li>
+    </ul>
+
+    <h2>Common questions</h2>
+
+    <h3>Do I need an internet connection?</h3>
+    <p>No. The app is offline by default; macro data ships as a dated snapshot. Only App Store purchases and the optional LLM enhancement use the network.</p>
+
+    <h3>Where does it say how old the data is?</h3>
+    <p>The main screen shows the snapshot month under the input box, and every report footer repeats it. If the snapshot is old, treat the macro part as background rather than a live read.</p>
+
+    <h3>I bought Pro but it is not unlocked</h3>
+    <p>Open <b>Pro panel → Purchase → Restore purchases</b>. Make sure you are signed in with the same Apple ID used for the purchase. If it still fails, email us with the purchase date and the Apple receipt email.</p>
+
+    <h3>How do I delete my data?</h3>
+    <p><b>Pro panel → Data &amp; Privacy → Clear all local data</b>. Everything you typed lives only on this device, so this is a real deletion. Uninstalling the app does the same.</p>
+
+    <h3>Why is my question answered in Chinese in the assistant?</h3>
+    <p>The assistant retrieves from a bundled Chinese-language research library, so quoted sources stay in the original language. The interface itself follows your language setting.</p>
+
+    <h3>Can it tell me what to buy?</h3>
+    <p>No. It structures a decision and shows the arithmetic and the rules it applied; the decision is yours. Output is methodology and information, not investment advice.</p>
+
+    <h2>Privacy</h2>
+    <p>See the <a href="./privacy.html">privacy policy</a> for what is stored on the device and the two optional network paths.</p>
+  </section>
+
+  <section data-lang="zh">
+    <h2>联系我们</h2>
+    <div class="card"><b>邮箱：</b><a href="mailto:support@sheathed.app">support@sheathed.app</a><br>
+    <span class="meta">通常 2 个工作日内回复。请附上 iOS 版本与 App 版本（专业面板 → 关于）。</span></div>
+
+    <h2>一分钟上手</h2>
+    <ul>
+      <li>在主输入框写一句话，例如「这套房 680 万，首付三成，家庭年收入 60 万，现在该不该买？」</li>
+      <li>在「补充信息」里填你知道的数字（总价、估值、现金流、负债），填得越准结论越具体。</li>
+      <li>点「评估」，得到结论、三条带数值的理由、最大风险、三步行动与缺失信息。</li>
+      <li>点「存为项目」进入项目台，或「加入观察」继续跟踪。</li>
+    </ul>
+
+    <h2>常见问题</h2>
+
+    <h3>需要联网吗？</h3>
+    <p>不需要。默认完全离线，宏观数据是内置的带日期快照。只有 App Store 内购与可选的 LLM 增强会联网。</p>
+
+    <h3>数据有多旧，在哪里看？</h3>
+    <p>主界面输入框下方显示快照月份，每份报告页脚也会重复。快照较旧时，把宏观部分当作背景而不是实时判断。</p>
+
+    <h3>买了专业版却没解锁</h3>
+    <p>打开「专业面板 → 购买 → 恢复购买」，确认登录的是购买时使用的同一 Apple ID。仍失败请邮件告知购买日期与 Apple 收据邮件。</p>
+
+    <h3>怎么删除我的数据？</h3>
+    <p>「专业面板 → 数据与隐私 → 清空本地数据」。你输入的一切只存在本机，所以这是真正的删除；卸载 App 同理。</p>
+
+    <h3>为什么助手的答案里有中文？</h3>
+    <p>助手从内置的中文研究文献库检索，引用的原文保持原语言；界面本身跟随你的语言设置。</p>
+
+    <h3>它会告诉我买什么吗？</h3>
+    <p>不会。它只把一次决策结构化，给出算式与所用规则，决定权在你。输出是方法论与信息参考，不构成投资建议。</p>
+
+    <h2>隐私</h2>
+    <p>设备上存了什么、哪两条网络路径是可选的，见<a href="./privacy.html">隐私政策</a>。</p>
+  </section>
+
+  <footer>
+    <a href="./support.html">Support</a> · <a href="./privacy.html">Privacy</a> · © 2026 Sheathed
+  </footer>
+</div>
+<script>
+  document.querySelectorAll('.switch button').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var lang = b.getAttribute('data-set');
+      document.querySelectorAll('.switch button').forEach(function (x) { x.classList.toggle('on', x === b); });
+      document.querySelectorAll('[data-lang]').forEach(function (s) { s.classList.toggle('on', s.getAttribute('data-lang') === lang); });
+      document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
+    });
+  });
+</script>
+</body>
+</html>
